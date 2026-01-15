@@ -8,6 +8,7 @@ system:
        error: "Unable to process that action. Please check permissions and ticket status."
 
 config:
+   default_agent_user: "agentuser@ottoapplications.com"
    agent_name: "DynamicActionRouting"
    agent_label: "DynamicActionRouting"
    description: "Routes support tickets with context-aware action availability"

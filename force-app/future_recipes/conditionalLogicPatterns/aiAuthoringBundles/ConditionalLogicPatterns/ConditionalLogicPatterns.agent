@@ -2,6 +2,7 @@
 # This agent demonstrates comprehensive conditional logic patterns
 
 config:
+   default_agent_user: "agentuser@ottoapplications.com"
    agent_name: "ConditionalLogicPatterns"
    agent_label: "ConditionalLogicPatterns"
    description: "Evaluates loan applications using complex conditional logic"

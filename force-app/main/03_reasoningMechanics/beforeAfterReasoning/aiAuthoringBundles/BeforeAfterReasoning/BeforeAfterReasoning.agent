@@ -2,6 +2,7 @@
 # Demonstrates before_reasoning and after_reasoning lifecycle events
 
 config:
+   default_agent_user: "agentuser@ottoapplications.com"
    agent_name: "BeforeAfterReasoning"
    agent_label: "BeforeAfterReasoning"
    description: "Demonstrates reasoning lifecycle events"

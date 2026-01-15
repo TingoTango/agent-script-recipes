@@ -2,6 +2,7 @@
 # This agent demonstrates all input binding techniques
 
 config:
+   default_agent_user: "agentuser@ottoapplications.com"
    agent_name: "AdvancedInputBindings"
    agent_label: "AdvancedInputBindings"
    description: "Generates reports using various input binding patterns"

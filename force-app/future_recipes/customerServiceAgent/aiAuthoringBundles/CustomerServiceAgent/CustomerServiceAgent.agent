@@ -2,6 +2,7 @@
 # Complete real-world customer service agent
 
 config:
+   default_agent_user: "agentuser@ottoapplications.com"
    agent_name: "CustomerService_Agent"
    agent_label: "Customer Service Agent"
    description: "Complete customer service agent with issue classification, resolution workflows, and escalation"

@@ -2,6 +2,7 @@
 # This agent demonstrates using linked variables from external context
 
 config:
+   default_agent_user: "agentuser@ottoapplications.com"
    agent_name: "ContextHandling"
    agent_label: "ContextHandling"
    description: "Uses platform context for personalized experiences"

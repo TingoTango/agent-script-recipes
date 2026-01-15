@@ -2,6 +2,7 @@
 # This agent demonstrates running code after actions complete
 
 config:
+   default_agent_user: "agentuser@ottoapplications.com"
    agent_name: "ActionCallbacks"
    agent_label: "ActionCallbacks"
    description: "Processes payments with post-action callbacks"

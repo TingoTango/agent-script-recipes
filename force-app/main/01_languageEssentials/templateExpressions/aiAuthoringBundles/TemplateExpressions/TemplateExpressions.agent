@@ -2,6 +2,7 @@
 # This agent demonstrates how to use template expressions to create dynamic, personalized responses
 
 config:
+   default_agent_user: "agentuser@ottoapplications.com"
    agent_name: "TemplateExpressions"
    agent_label: "TemplateExpressions"
    description: "Personalized shopping assistant using template expressions for dynamic content"
